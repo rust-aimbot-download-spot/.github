@@ -1,2 +1,81 @@
-# .github
-Rust Aimbot Download for Windows — external Rust aimbot with adjustable FOV, smooth aim, recoil control and per-weapon settings.
+<h1 align="center">Rust Aimbot Download for Windows</h1>
+<p align="center"><sub>Rust · AIMBOT · WINDOWS PC · Updated build · Current game patch</sub></p>
+<p>Smooth aim assistance for Rust with all features unlocked. Tune FOV, smoothing, bone priority and recoil control, then toggle the bot with a single key on Windows 10 and Windows 11. The utility ships as a single portable executable and requires no account.</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10_%2F_11-0078D6?style=flat-square&amp;logo=windows&amp;logoColor=white" alt="Windows: 10 / 11">
+  <img src="https://img.shields.io/badge/Anti--cheat-EAC_bypass-2ea043?style=flat-square" alt="Anti-cheat: EAC bypass">
+  <img src="https://img.shields.io/badge/Overlay-Stream--proof-1f6feb?style=flat-square" alt="Overlay: Stream-proof">
+  <img src="https://img.shields.io/badge/Account-Not_required-6e7781?style=flat-square" alt="Account: Not required">
+</p>
+<p align="center">
+  <a href="https://buildledger.dev/rust_aimbot_download"><img src="https://img.shields.io/badge/Download_for_Windows-Direct_Download-16a34a?style=for-the-badge&amp;logo=windows&amp;logoColor=white" height="48" alt="Download Rust Aimbot Download for Windows"></a>
+</p>
+> **Anti-cheat:** Easy Anti-Cheat (EAC) — bypassed
+
+
+<p align="center"><sub>Windows 10 / 11 · 64-bit · External loader · Updated for current patch</sub></p><p align="center"><a href="#features">Features</a> · <a href="#what-you-get">What you get</a> · <a href="#quick-start">Quick start</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+---
+
+## Features
+
+- **◇ Smooth aiming** — Control aim speed and smoothing for natural-looking camera movement.
+- **◇ Bone priority** — Target head, neck, chest or nearest visible bone with configurable priority.
+- **◇ Recoil control** — Compensate weapon recoil and spread while aiming at a target.
+- **◇ Visibility check** — Lock only to visible targets and ignore enemies behind solid walls.
+- **◇ Per-weapon profiles** — Store separate aim settings for rifles, snipers, pistols and SMGs.
+- **◇ Adjustable FOV** — Set the aimbot field of view and activate it with a custom key or mouse button.
+
+## What you get
+
+- Complete loader for Windows 10 / 11 (64-bit)
+- All listed features unlocked — no subscription needed
+- Pre-configured settings with sensible defaults
+- Current game support and clean overlay menu
+- Step-by-step setup guide included
+
+## Quick start
+
+1. Download the [full setup](https://buildledger.dev/rust_aimbot_download) using the button on this page.
+2. Run the loader as administrator and wait for the menu to load.
+3. Launch Rust and join a match or server.
+4. Press INSERT to open the menu and toggle features.
+
+External overlay only — no extra dependencies or background services. Tested on Windows 10 and Windows 11 (64-bit).
+
+## Requirements
+
+| | |
+|---|---|
+| OS | Windows 10 / 11 (64-bit) |
+| Processor | Intel or AMD 64-bit CPU |
+| RAM | 8 GB or more |
+| Disk space | 1 GB free |
+| Graphics | DirectX 11 compatible GPU |
+| Game | Windows PC version of Rust |
+| Anti-cheat | Easy Anti-Cheat (EAC) — bypassed |
+
+## FAQ
+
+**Does it work offline?**  
+Yes. The loader runs locally and only needs the game itself.
+
+**Is it updated?**  
+Yes. Features are kept compatible with the current game version.
+
+**Can I customise settings?**  
+Yes. Every feature and key bind can be changed from the menu.
+
+**Do I need an account?**  
+No. Install the loader and use it right away.
+
+**Does it bypass EAC?**  
+Yes. The loader bypasses Easy Anti-Cheat and is updated for the current game patch.
+
+## Download
+
+<p align="center">
+  <a href="https://buildledger.dev/rust_aimbot_download"><img src="https://img.shields.io/badge/Download_Windows_Build-Updated-1f883d?style=for-the-badge&amp;logo=windows&amp;logoColor=white" height="46" alt="Download Rust Aimbot Download for Windows"></a>
+</p>
+<p align="center"><sub>Windows 10 / 11 · 64-bit · External loader · Updated for current patch</sub></p>
